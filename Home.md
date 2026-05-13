@@ -10,7 +10,7 @@ ACE solves this. It is a fully automated, end-to-end orchestration solution that
 
 * **100% Non-Destructive:** ACE keeps your game and mod folders completely free from changes. It creates its own virtual copy of the Data folder using hard links and works on copies of your plugins and creates copies of the mods loose and BA2 asset files.
 * **Ready-to-Install Output:** After processing, ACE packages the ESLified plugin, its patched dependent plugins, and all patched asset and config files into a brand new mod .zip archive ready to be installed via your Vortex or MO2 mod manager.
-* **Smart Asset Patching:** Automatically renames FaceGen/Voice files (or injects IOVR records), avoiding the dreaded "Brown Face" and silent NPC bugs.
+* **Smart Asset Patching:** Automatically renames FaceGen/Voice files (or injects **IOVR Overwrite FileName FormID** records), avoiding the dreaded "Brown Face" and silent NPC bugs.
 * **Papyrus Handling:** Automatically decompiles, patches hardcoded FormIDs, and recompiles Papyrus scripts—whether they are loose or packed in a .ba2 archive.
 
 ### Supported Configs & Frameworks
