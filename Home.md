@@ -25,6 +25,8 @@ ACE automatically detects and patches config files for the following frameworks:
 * _Transfer Settlements (Blueprints)_
 * _X-Cell / Addictol_
 * _PipBoy Tabs_
+* _Wheel Menu_
+* _Bullet Counted Reload System (BCP)_
 * _Far Object LOD Improvement Project (FOLIP)_
 * _Advanced Animation Framework (AAF)_
 * _OCBP and OCBPC_
