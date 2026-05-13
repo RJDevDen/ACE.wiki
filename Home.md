@@ -41,7 +41,7 @@ ACE automatically detects and patches config files for the following frameworks:
 ### 2. Using ACE
 
 * [The ACE User Interface](https://github.com/RJDevDen/ACE/wiki/ACE-User-Interface) - A guide to the Welcome, Settings, Plugin Selection, Results, and Support tabs.
-* [How to Compact a Mod](https://github.com/RJDevDen/ACE/wiki/How-to-Compact-a-Mod) - A step-by-step walkthrough of the scanning, validation, and ESLification process.
+* [How to ESLify a Mod](https://github.com/RJDevDen/ACE/wiki/How-to-ESLify-a-Mod) - A step-by-step walkthrough of the scanning, validation, and ESLification process.
 
 ### 3. Advanced Technical Information
 
