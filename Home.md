@@ -46,7 +46,7 @@ ACE automatically detects and patches config files for the community's most popu
 ### 3. Advanced Technical Information
 
 * [Record Types & Compacting Risks](https://github.com/RJDevDen/ACE/wiki/Record-Types-&-Compacting-Risks) - A detailed breakdown of the dangers associated with compacting specific records (New Worldspaces, Cells, NavMeshes, Precombines, etc.).
-* [How ACE Works (The Process Flow)](https://github.com/RJDevDen/ACE/wiki/Home/wiki-link-technical) - A behind-the-scenes look at the step-by-step job ACE sends to xEdit.
+* [How ACE Works (The Process Flow)](https://github.com/RJDevDen/ACE/wiki/How-ACE-Works-(The-Process-Flow)) - A behind-the-scenes look at the step-by-step job ACE sends to xEdit.
 
 ### 4. Help & Support
 
