@@ -40,7 +40,7 @@ ACE automatically detects and patches config files for the community's most popu
 ### 2. Using ACE
 
 * [The ACE User Interface](https://github.com/RJDevDen/ACE/wiki/ACE-User-Interface) - A guide to the Welcome, Settings, Plugin Selection, Results, and Support tabs.
-* [How to Compact a Mod](https://github.com/RJDevDen/ACE/wiki/Home/wiki-link-guide) - A step-by-step walkthrough of the scanning, validation, and ESLification process.
+* [How to Compact a Mod](https://github.com/RJDevDen/ACE/wiki/How-to-Compact-a-Mod) - A step-by-step walkthrough of the scanning, validation, and ESLification process.
 * [Save-Safe vs Standard Mode](https://github.com/RJDevDen/ACE/wiki/Home/wiki-link-modes) - Understanding FormID compacting modes and how they affect your save games.
 
 ### 3. Advanced Technical Information
