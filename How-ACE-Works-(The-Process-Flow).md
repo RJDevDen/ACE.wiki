@@ -8,9 +8,9 @@ Here is the step-by-step breakdown of the ACE pipeline.
 
 Before a single byte of data is changed, ACE ensures the environment is safe.
 
-1. Dependency Mapping: ACE scans your entire load order to find every active patch or plugin that relies on your target mod as a master. These dependent plugins must be loaded and patched simultaneously, or they will break.
+1. **Dependency Mapping:** ACE scans your entire load order to find every active patch or plugin that relies on your target mod as a master. These dependent plugins must be loaded and patched simultaneously, or they will break.
 
-2. Error Checking: ACE checks the plugin for unresolved errors. If a plugin is already broken (e.g., missing masters), ACE halts the process to prevent compounding the damage.
+2. **Error Checking:** ACE checks the plugin for unresolved errors. If a plugin is already broken (e.g., missing masters), ACE halts the process to prevent compounding the damage.
 
 3. Backup Generation: ACE creates a complete, timestamped backup of the target plugin, its dependent patches, and all associated external assets (scripts, FaceGen, etc.) in a dedicated backup folder.
 
