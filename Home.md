@@ -51,4 +51,4 @@ ACE automatically detects and patches config files for the community's most popu
 ### 4. Help & Support
 
 * [Troubleshooting & FAQ](https://github.com/RJDevDen/ACE/wiki/Troubleshooting-&-FAQ) - Solutions to common errors.
-* [How to Report a Bug (Support Bundles)](https://github.com/RJDevDen/ACE/wiki/Home/wiki-link-support) - How to use the Support Tab to generate a bundle for bug reports.
+* [How to Report a Bug (Support Bundles)](https://github.com/RJDevDen/ACE/wiki/How-to-Report-a-Bug-(Support-Bundles)) - How to use the Support Tab to generate a bundle for bug reports.
