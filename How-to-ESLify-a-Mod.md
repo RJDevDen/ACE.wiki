@@ -23,11 +23,17 @@ Before starting, ensure you have completed the [Requirements & Initial Setup](ht
 
 # Step 3: Scan Your Load Order
 
-Navigate to the Welcome tab.
+1. Navigate to the **Welcome** tab.
 
-Click the Scan Load Order button.
+2. Click the refresh ⟳ button for ACE to scan your Data folder for any plugins which are deployed by your mod manager. That will highlight the potential candidates of ESP plugins.
 
-ACE will now read your plugins.txt and evaluate your active mods. This may take a few moments depending on the size of your load order.
+3. Click on the **Candidates Validation** button which will start xEdit which will be assessing the plugins whether they can be ESLified (this is a rough estimate whether those can be ESLified and not guarantee).
+
+4. When xEdit starts make sure all plugins are selected and click **OK** for the process to start.
+
+5. Wait for the scan to complete (first time the scan might the a while).
+
+6. Once the scan had finishes you can close xEdit anc come back to ACE.
 
 # Step 4: Select Plugins to Compact
 
