@@ -21,7 +21,7 @@ Before starting, ensure you have completed the [Requirements & Initial Setup](ht
 
 4. **Choose your Mode:** Select either Save-Safe Mode (skips compacting if it breaks ongoing saves i.e. ESLification for plugin will fail if conflict is found) or Standard Mode (forces compaction, breaking ongoing saves but maximizing ESLification potential).
 
-# Step 3: Scan Your Load Order
+# Step 3: Scan Your Plugins
 
 1. Navigate to the **Welcome** tab.
 
@@ -33,45 +33,49 @@ Before starting, ensure you have completed the [Requirements & Initial Setup](ht
 
 5. Wait for the scan to complete (first time the scan might the a while).
 
-6. Once the scan had finishes you can close xEdit anc come back to ACE.
+6. Once the scan has finishes you can close xEdit and come back to ACE.
 
-# Step 4: Select Plugins to Compact
+# Step 4: Select Plugins to Compact and ESLify
 
-1. Once the scan is complete, move to the Plugin Selection tab.
+1. Go to the **Plugin Selection** tab.
 
-2. You will see a list of your active plugins. ACE will help highlight plugins that are prime candidates for ESLification (e.g., plugins with under 2048 records).
+2. You will see a list of your active plugins. ACE will help highlight plugins that are prime candidates for ESLification.
 
-3. Select your targets: Check the boxes next to the plugins you wish to process.
-    * Tip: If you select a plugin that is a "master" for other patches lower in your load order, ACE will automatically identify and handle those dependent patches so they don't break.
+3. Check the boxes next to the plugins you wish to process.
 
 # Step 5: Run the Job
 
-1. Click the Run (or Start) button.
+1. Click the **Run ACE** button which will start xEdit which will start plugins ESLification and asset files patching one plugin at a time.
 
-2. ACE will now take over. You will see progress indicators as it orchestrates the workflow:
-    * Creating the virtual data folder.
-    * Sending the compaction job to xEdit.
-    * Extracting archives, decompiling scripts, and patching FormIDs in FaceGen, Voice, and config files.
-    * Recompiling scripts and repackaging the .ba2 archives.
+2. When xEdit starts make sure all plugins are selected and click **OK** for the process to start.
 
-3. Do not interrupt the process. Depending on the size of the mods and scripts, this can take anywhere from a few seconds to several minutes.
+3. Do not interrupt the process. Depending on the quantity of plugins selected, the plugins records count, the size of the mods, their asset/config/script files, this can take anywhere from a few minutes to several hours.
+
+4. Once the process has finishes you can close xEdit and come back to ACE.
+
+5. At this point ACE will start packaging the ESLified plugins, their dependencies and any patched asset/config files into new mods archives in the Output folder.
 
 # Step 6: Review Results & Install
 
-1. When the process finishes, you will be taken to the Results tab.
+1. When the process finishes, you will be taken to the **Results** tab.
 
-2. Review the Log: Carefully check which plugins succeeded and which failed. If a plugin failed, ACE will provide a reason (e.g., "Too many records", "Pre-existing errors", or "Unpatchable FormID references").
+2. In the table on the left you will be able to see:
+    * which plugins were successfully ESLified
+    * which plugins were ESLified but had pre-existing errors which are known to cause CTDs
+    * which plugins failed ESLification 
 
-3. Locate the Output: ACE will place the successfully processed .esp and .ba2 files into a dedicated Output Folder (usually defined in your settings).
+3. In the right pane check the log file for details why certain plugins failed ESLification.
 
-4. Install the New Files: * MO2 Users: Zip the contents of the ACE Output folder and install it as a new mod, or create an empty mod, open it in Explorer, and paste the output files inside. Ensure it overwrites the original mod files.
+Note: If you click on a plugin its name will automatically be populated in the search bar of the log viewer.
 
-Vortex Users: Drop the output files into your mod staging folder, replacing the original files, and redeploy.
+4. Next, you can choose to either install all the successfully ESLified mods to your mod manager mods staging folder, or do them one at a time via the table in the left pane.
+
+5. Alternatively, by clicking on any of the mod zip files, or by clicking on the **Output Folder** button ACE will take you to the Output folder where all the new mods zip files are located and you can install them manually in your mod manager as any other manually installed mod.
 
 # Step 7: Final Steps
 
 1. Re-enable any plugins you temporarily disabled in Step 1.
 
-2. Sort your load order using LOOT.
+2. Sort your load order.
 
-3. Boot up Fallout 4 and test your game! Verify that the compacted mods (and any related faces, voices, or quests) are functioning correctly.
+3. Start Fallout 4 and test your game! Verify that the compacted mods (and any related faces, voices, or quests) are functioning correctly.
