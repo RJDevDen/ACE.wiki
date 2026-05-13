@@ -55,7 +55,7 @@ Before starting, ensure you have completed the [Requirements & Initial Setup](ht
 
 5. At this point ACE will start packaging the ESLified plugins, their dependencies and any patched asset/config files into new mods archives in the Output folder.
 
-# Step 6: Review Results & Install
+# Step 6: Review Results & Install Mods
 
 1. When the process finishes, you will be taken to the **Results** tab.
 
@@ -71,6 +71,15 @@ Note: If you click on a plugin its name will automatically be populated in the s
 4. Next, you can choose to either install all the successfully ESLified mods to your mod manager mods staging folder, or do them one at a time via the table in the left pane.
 
 5. Alternatively, by clicking on any of the mod zip files, or by clicking on the **Output Folder** button ACE will take you to the Output folder where all the new mods zip files are located and you can install them manually in your mod manager as any other manually installed mod.
+
+6. Once you have the mods you want installed via ACE there are few more steps on the mod manage side:
+    * For Vortex users
+        * When you start Vortex and do **Deploy Mods** it will detect the new mods been added to its mods staging folder
+        * Accept any warnings about files changed on this (as that is what happens when you directly extract a mod in Vortex's mods staging folder)
+        * The new mods may have to be enabled in Vortex and **Deploy Mods** started
+        * When prompted about files conflicts make sure the new mods files are loaded after any other conflicting files
+    * For MO2 users
+        * TBC
 
 # Step 7: Final Steps
 
