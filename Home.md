@@ -34,7 +34,7 @@ ACE automatically detects and patches config files for the community's most popu
 
 ### 1. Getting Started
 
-* [Requirements & Initial Setup](https://github.com/RJDevDen/ACE/wiki/Home/wiki-link-setup) - Setting up xEdit, BSArch, Champollion, and Caprica.
+* [Requirements & Initial Setup](https://github.com/RJDevDen/ACE/wiki/Requirements-&-Initial-Setup) - Setting up xEdit, BSArch, Champollion, and Caprica.
 * [General Warnings & Disclaimers](https://github.com/RJDevDen/ACE/wiki/Home/wiki-link-warnings) - Crucial things to know before you start compacting (Engine bugs, DLL warnings, and update risks).
 
 ### 2. Using ACE
