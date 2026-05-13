@@ -12,6 +12,8 @@ Compacting these records often triggers fundamental engine bugs or breaks baked 
 
 * **Precombines/Previs (XCRI/VISI):** Compacting FormIDs permanently breaks existing Precombine `.nif` and Previs `.uvd` files because the original IDs are baked directly into their internal binary data. If you ESLify this plugin, you must regenerate Precombines and Previs in the Creation Kit; otherwise, your game will experience severe flickering and crashes.
 
+Note: The **Plugin Selection** tab in ACE is set by default to hide the plugins with high risk records
+
 # 🟡 Moderate Risk (Proceed with Caution)
 
 These records either require manual touch-ups after compacting or are highly susceptible to breaking if you install new patches for the mod in the future.
@@ -56,5 +58,3 @@ These records are generally completely safe to compact and ESLify.
 * **Global Variables (GLOB):** Internal data values (like custom economy tweaks or toggles) do not rely on external files and are completely safe to compact.
 
 * **Texture Sets (TXST):** Internal records that point the engine to standard texture (.dds) file paths. Because their FormIDs do not dictate external file names, compacting them is completely safe and will not break visuals (as long as dependent patches are compacted simultaneously).
-
-The **Plugin Selection** tab in ACE is set by default to hide the plugins with high risk records
