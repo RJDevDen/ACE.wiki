@@ -59,19 +59,17 @@ ACE features a multi-tab UI with extensive tooltips to guide you. Most settings 
     * Point ACE to your MO2 executable path
     * Click on **Get Game/Mods Folders** for ACE to try and find required mods staging and game folder
     * In case ACE fails to find the folders choose them manually
-2. **Fallout 4 Game Directory:** Point ACE to your main Fallout 4 installation folder (where `Fallout4.exe` is located).
-
-3. **Tool Paths:** Set the executable file paths for the four tools listed above:
-* FO4Edit.exe
-* Bsarch.exe
-* Champollion.exe
-* Caprica.exe
+4. **Tool Paths:** Set the executable file paths for the four tools listed bellow:
+* xEdit
+* BSArch
+* Champollion
+* Caprica
 
 4. **FormID Compacting Mode:** While in the settings, take note of this crucial option:
-* **Save-safe mode:** Attempts to preserve ongoing save games by carefully selecting how it compacts.
-* **Standard mode:** Forces ESLification regardless of the impact, which will break ongoing save games. (Use this if you are building a new load order for a new playthrough).
+* **Save-safe mode:** Attempts to preserve ongoing save games by carefully selecting how it compacts. Keep in mind that many plugins may fail be ESLified with this mode due to records conflicts.
+* **Standard mode:** Forces ESLification regardless of the impact, which will break ongoing save games. Use this mode if you are starting a new playthrough.
 
-(Note: ACE is completely non-destructive. It keeps your game and mod folders free from changes by creating its own virtual copy of the Data folder via hard links for xEdit to use.)
+_Note: ACE is designed to be non-destructive. It keeps your game and mod folders free from changes by creating its own virtual copy of the Data folder via hard links for xEdit to use._
 
 # ⚠️ Crucial Pre-Flight Checks
 
