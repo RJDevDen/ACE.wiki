@@ -6,19 +6,28 @@ This page covers what you need to download and how to configure ACE for its firs
 
 Before launching ACE, ensure you have downloaded and extracted the following tools. You do not need to install them in the Fallout 4 directory; just place them somewhere accessible on your PC.
 
-1. [FO4Edit (xEdit)](https://www.nexusmods.com/fallout4/mods/2737)
+## 1. FO4Edit (xEdit)
 
-* **Why ACE needs it:** xEdit is the core engine ACE uses to validate ESLification candidates, check record counts, update plugin headers, and safely compact FormIDs without corrupting your data.
+* **Purpose:** xEdit is the core engine ACE uses to validate ESLification candidates, check record counts, check plugins for errors, update plugin headers, and safely compact FormIDs without corrupting your data.
+* **Download:** [xEdit NexusMod](https://www.nexusmods.com/fallout4/mods/2737), [xEdit GitHub](https://github.com/TES5Edit/TES5Edit/releases) or for the latest version [xEdit Discord] (https://discord.gg/pF9U5FmD6w)
+* **Install:**
+    * To install xEdit just extract the archive into a folder on your disk
+    * Create a .bat file with the following content _(OPTIONAL: useful if you plan to use xEdit for other modding/patching needs)_
 
-2. [BSArch](https://github.com/TES5Edit/TES5Edit/blob/dev/Tools/BSArch/bsarch.exe) (or via Nexus)
+        `xEdit64.exe -FO4 -IKnowWhatImDoing -autoload`
 
-* **Why ACE needs it:** Required for handling mod archives. ACE uses BSArch to extract .ba2 archives to a temporary folder, allowing safe renaming/patching of assets and config files, and then repackages them into a new archive when finished.
+## 2. BSArch
 
-3. [Champollion](https://www.nexusmods.com/fallout4/mods/3742)
+* **Purpose:** Required for handling mod archives. ACE uses BSArch to extract .ba2 archives to a temporary folder, allowing safe renaming/patching of assets and config files, and then repackages them into a new archive when finished.
+* **Download:** [BSArch CLI Mod Page](https://www.nexusmods.com/newvegas/mods/64745), or BSArch is part of xEdit so [xEdit GitHub](https://github.com/TES5Edit/TES5Edit/releases) or for the latest version [xEdit Discord] (https://discord.gg/pF9U5FmD6w)
+* **Install:**
+    * To install xEdit just extract the archive into a folder on your disk
 
-* **Why ACE needs it:** A Papyrus decompiler. When a plugin is compacted, hardcoded FormIDs in scripts break. ACE uses Champollion to decompile .pex scripts into readable source files so it can find and patch those broken FormIDs.
+## 3. Champollion
 
-4. [Caprica](https://www.nexusmods.com/fallout4/mods/7380)
+* **Purpose:** A Papyrus decompiler. When a plugin is compacted, hardcoded FormIDs in scripts break. ACE uses Champollion to decompile .pex scripts into readable source files so it can find and patch those broken FormIDs.
+
+## 4. Caprica
 
 * **Why ACE needs it:** A Papyrus compiler. Once ACE has successfully patched the decompiled scripts, it uses Caprica to recompile them back into .pex format for the game to read.
 
