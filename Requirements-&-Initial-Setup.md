@@ -9,7 +9,7 @@ Before launching ACE, ensure you have downloaded and extracted the following too
 ## 1. FO4Edit (xEdit)
 
 * **Purpose:** xEdit is the core engine ACE uses to validate ESLification candidates, check record counts, check plugins for errors, update plugin headers, and safely compact FormIDs without corrupting your data.
-* **Download:** [xEdit Mod Page](https://www.nexusmods.com/fallout4/mods/2737), [xEdit GitHub](https://github.com/TES5Edit/TES5Edit/releases) or for the latest version [xEdit Discord] (https://discord.gg/pF9U5FmD6w)
+* **Download:** [xEdit Mod Page](https://www.nexusmods.com/fallout4/mods/2737), [xEdit GitHub](https://github.com/TES5Edit/TES5Edit/releases) or for the latest version [xEdit Discord](https://discord.gg/pF9U5FmD6w)
 * **Install:**
     * To install xEdit just extract the archive into a folder on your disk
     * We will need the 64-bit version of xEdit ``xEdit64.exe``
