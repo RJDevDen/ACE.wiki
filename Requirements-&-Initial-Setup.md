@@ -20,7 +20,7 @@ Before launching ACE, ensure you have downloaded and extracted the following too
 ## 2. BSArch
 
 * **Purpose:** Required for handling mod BA2 archives. ACE uses BSArch to extract .ba2 archives to a temporary folder, allowing safe renaming/patching of assets and config files, and then repackages them into a new archive when finished.
-* **Download:** [BSArch CLI Mod Page](https://www.nexusmods.com/newvegas/mods/64745), or as BSArch is part of xEdit [xEdit GitHub](https://github.com/TES5Edit/TES5Edit/releases) or for the latest version [xEdit Discord] (https://discord.gg/pF9U5FmD6w)
+* **Download:** [BSArch CLI Mod Page](https://www.nexusmods.com/newvegas/mods/64745), or as BSArch is part of xEdit [xEdit GitHub](https://github.com/TES5Edit/TES5Edit/releases) or for the latest version [xEdit Discord](https://discord.gg/pF9U5FmD6w)
 * **Install:**
     * To install BSArch just extract the archive into a folder on your disk
     * We will need the 64-bit version of BSArch CLI ``BSArch64.exe``
